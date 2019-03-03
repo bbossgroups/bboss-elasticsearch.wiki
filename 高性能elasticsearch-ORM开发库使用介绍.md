@@ -1,5 +1,3 @@
-## 高性能elasticsearch ORM开发库使用介绍
-
 ![bboss](https://static.oschina.net/uploads/user/47/94045_50.jpg?t=1386945037000)
 
 
